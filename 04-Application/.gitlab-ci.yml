@@ -35,7 +35,7 @@ build:
 
 # This job will deploy our application based on our Kube manifest
 release:
-  image: alpine/helm:latest
+  image: alpine/helm:latest@sha256:7a67b35df96f2ebc295072d4748a82853224c8ea70eed5aaddc107482d0589ba
   stage: deploy
   extends:
     - .tags
